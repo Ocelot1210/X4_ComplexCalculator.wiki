@@ -1,3 +1,3 @@
-# Manuals by Language
-- [English](./en/manual.md)
-- [日本語](./ja/manual.md)
+﻿# Manuals by Language
+- [English](./en_doc_manual)
+- [日本語](./ja_doc_manual)
