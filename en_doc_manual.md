@@ -3,7 +3,7 @@
 # Table of contents
 <!-- TOC depthFrom:2 -->
 
-- [3. How to start](#3-how-to-start)
+- [1. How to start](#1-how-to-start)
 - [2. Function description of each window](#2-function-description-of-each-window)
     - [2.1. Main window](#21-main-window)
     - [2.2. Plan area](#22-plan-area)
@@ -19,7 +19,7 @@
 <!-- /TOC -->
 
 
-## 3. How to start
+## 1. How to start
 1. Double-click the X4_ComplexCalculator shortcut to launch it.   
 ![launch](./en_img_01_launch_launch.jpg)
 1. Extracting data from a game file. (Only at first startup)  
