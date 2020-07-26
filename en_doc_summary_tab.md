@@ -30,10 +30,10 @@
 ![need_ware](./en_img_05_summary_tab_need_ware.jpg)  
 | No | Item | Description |
 | ---: | --- | --- |
-| 1 | Ware name | Displays the name of the wearer as required by the worker. |
+| 1 | Ware name | Displays the name of the ware as required by the worker. |
 | 2 | Necessary amount | Displays amount of No.1 ware. |
-| 3 | Production | Displays the amount of wear production at the current station. |
-| 4 | Diff | Displays "Production" - "Necessary amount".<br>If the value is negative, the background color turns red to indicate that the wear is missing. |  
+| 3 | Production | Displays the amount of ware production at the current station. |
+| 4 | Diff | Displays "Production" - "Necessary amount".<br>If the value is negative, the background color turns red to indicate that the ware is missing. |  
 <br>
 
 ### 1.2. Module info
@@ -50,8 +50,8 @@
 ![profit](./en_img_05_summary_tab_profit.jpg)  
 | No | Item | Description |
 | ---: | --- | --- |
-| 1 | Ware name | Displays the names of the garments produced and consumed in the station. |
-| 2 | Amount | Displays the amount of No. 1.<br>If the value is negative, the ware is missing. |
+| 1 | Ware name | Displays the names of the ware produced and consumed in the station. |
+| 2 | Quantity | Displays the amount of No. 1.<br>If the value is negative, the ware is missing. |
 | 3 | Unit price | Display the sale/purchase price of the ware. |
 | 4 | Price | Display the amount x Unit price.<br>If the value is negative, the background color turn red. |
 <br>

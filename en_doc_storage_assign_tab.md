@@ -25,6 +25,6 @@
 | ---: | --- | --- |
 | 1 | Tier | The tier of No. 2 is displayed. |
 | 2 | Ware name | Displays the station's production/consumption ware. |
-| 3 | Allocated | Displays/Sets the number of pieces of storage space allocated for this wear. |
+| 3 | Allocated | Displays/Sets the number of pieces of storage space allocated for this ware. |
 | 4 | Allocable | Displays the remaining number of pieces available for allocation. |
-| 5 | Number after the specified time | Displays the number of wears after a specified time.<br> If the value is negative, the background color becomes red.<br> If "Allocated" &lt; "Allocable", the background color becomes yellow. |
+| 5 | Number after the specified time | Displays the number of wares after a specified time.<br> If the value is negative, the background color becomes red.<br> If "Allocated" &lt; "Allocable", the background color becomes yellow. |
