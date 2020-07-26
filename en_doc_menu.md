@@ -24,8 +24,8 @@
 | 2 | Save | Save over the current plan. |
 | 3 | Save as | Save your current plan under a different name. |
 | 4 | Open | Open the saved plan. |
-| 5 | Import | Described later. |
-| 6 | Export | Described later. |
+| 5 | Import | [Described later](#11-import). |
+| 6 | Export | [Described later](#12-export). |
 | 7 | Update DB | Extract the data again from the game file. |
 <br>
 

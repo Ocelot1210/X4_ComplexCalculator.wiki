@@ -24,8 +24,8 @@
 | 2 | 上書き保存 | 現在の計画を上書き保存します。 |
 | 3 | 名前を付けて保存 | 現在の計画を別名で保存します。 |
 | 4 | 開く | 保存した計画を開きます。 |
-| 5 | インポート | 後述 |
-| 6 | エクスポート | 後述 |
+| 5 | インポート | [後述](#11-インポート) |
+| 6 | エクスポート | [後述](#12-エクスポート) |
 | 7 | DB更新 | ゲームファイルから再度データを抽出します。 |
 <br>
 
@@ -33,7 +33,7 @@
 ![menu_file_import](./ja_img_02_menu_01_file_menu_file_export.jpg)
 | No | 項目 | 説明 |
 | ---: | --- | --- |
-| 1 | Station Calculator | [Station Calculator](http://www.x4-game.com/#/station-calculator)より計画をインポートします |
+| 1 | Station Calculator | [Station Calculator](http://www.x4-game.com/#/station-calculator) より計画をインポートします |
 | 2 | 既存の計画 | ゲーム中に保存した建造計画から計画をインポートします。 |
 | 3 | モジュールの装備 | ゲーム中に保存したモジュールの装備のプリセットをインポートします。 |
 
@@ -41,7 +41,7 @@
 ![menu_file_export](./ja_img_02_menu_01_file_menu_file_import.jpg)
 | No | 項目 | 説明 |
 | ---: | --- | --- |
-| 1 | Station Calclator | [Station Calclator](http://www.x4-game.com/#/station-calculator)へ計画をエクスポートします |
+| 1 | Station Calclator | [Station Calclator](http://www.x4-game.com/#/station-calculator) へ計画をエクスポートします |
 <br>
 
 ## 2. レイアウト(L)  
