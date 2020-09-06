@@ -42,7 +42,7 @@
 ![plan_area](./ja_img_03_plan_area_plan_area.jpg)
 - 計画エリア内の項目は右上の「×」ボタンで非表示にする事が可能です。
     - 非表示にした項目は計画エリア上部の「表示(V)」より再表示可能です。(画像は概要タブを非表示にした場合)  
-    ![plan_view](./ja_img_03_plan_area_plan_view.jpg)
+    ![plan_tab](./ja_img_03_plan_area_plan_tab.jpg)
 
 #### 2.2.1. モジュール一覧タブ
 [モジュール一覧タブの解説に記載](./ja_doc_module_tab)  

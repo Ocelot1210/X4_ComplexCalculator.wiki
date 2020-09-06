@@ -42,7 +42,7 @@
 ![plan_area](./en_img_03_plan_area_plan_area.jpg)
 - Items in the plan can be hidden by clicking the "X" button.
     - The hidden items can be redisplayed by clicking [View (V)] at the top of the work area. (Bellow image is with the summary tab hidden)  
-    ![plan_view](./en_img_03_plan_area_plan_view.jpg)
+    ![plan_tab](./en_img_03_plan_area_plan_tab.jpg)
 
 #### 2.2.1. Modules tab
 [Description of the modules tab here.](./en_doc_module_tab)  

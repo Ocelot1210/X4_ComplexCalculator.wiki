@@ -19,6 +19,7 @@
 | ---: | --- | --- |
 | 1 | Headquarters | Set whether the station is the headquarters or not. |
 | 2 | Actual workforce | Set the actual number of workers on the station.<br>You can also use the slider to set it up. |
+| 3 | Always maximum | If checked, the actual workforce is always fix at the maximum. | 
 <br>
 
 ## 2. Sector  
